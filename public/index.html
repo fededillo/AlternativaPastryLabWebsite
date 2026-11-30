@@ -19,16 +19,25 @@
 
   <main>
     <section class="scroll-cue" aria-label="Alternativa Pastry Lab">
-      <img src="/images/hero-screen.svg" alt="Alternativa Pastry Lab. Scrooool down.">
+      <picture>
+        <source media="(max-width: 820px)" srcset="/images/hero-screen-mobile.svg">
+        <img src="/images/hero-screen.svg" alt="Alternativa Pastry Lab. Scrooool down.">
+      </picture>
     </section>
 
-    <section class="statement">
-      <h1>
-        una dolce alternativa<br>
-        che arriva da un laboratorio<br>
-        artigianale di pasticceria<br>
-        senza glutine e inclusiva
-      </h1>
+    <section class="intro-split">
+      <div class="intro-split__rail" aria-hidden="true"></div>
+      <div class="intro-split__stack">
+        <section class="statement">
+          <h1>
+            una dolce alternativa<br>
+            che arriva da un laboratorio<br>
+            artigianale di pasticceria<br>
+            senza glutine e inclusiva
+          </h1>
+        </section>
+        <img class="story__photo story__photo--mobile" src="/images/chiara.jpg" alt="Chiara al lavoro su una torta nel laboratorio di Verona">
+      </div>
     </section>
 
     <section class="sweets" aria-labelledby="sweets-title">
@@ -46,7 +55,7 @@
         <p>Sono Chiara e la mia passione per la pasticceria nasce anche da un'esperienza personale: essere celiaca. Conoscere da vicino il mondo senza glutine mi ha portata a trasformare una necessità in una passione, e quella passione in un progetto: Alternativa Pastry Lab.</p>
         <p>Il mio obiettivo è creare dolci senza glutine capaci di conquistare tutti, senza rinunciare al gusto, alla bellezza e al piacere di concedersi qualcosa di speciale.</p>
       </div>
-      <img src="/images/chiara.jpg" alt="Chiara al lavoro su una torta nel laboratorio di Verona">
+      <img class="story__photo story__photo--desktop" src="/images/chiara.jpg" alt="Chiara al lavoro su una torta nel laboratorio di Verona">
     </section>
 
     <section class="paths" aria-label="Prossimi passi">
